@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kartu Ucapan Ulang Tahun ke-26</title>
+    <style>
+        body {
+            font-family: 'Comic Sans MS', cursive, sans-serif;
+            background-color: #FFEB3B;
+            color: #D5006D;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+        .card {
+            width: 300px;
+            margin: 50px auto;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+            background-color: white;
+            position: relative;
+            transition: transform 0.5s;
+        }
+        .hidden {
+            display: none;
+        }
+        .button {
+            background-color: #FF4081;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            padding: 10px 20px;
+            cursor: pointer;
+            font-size: 16px;
+            margin-top: 20px;
+        }
+        .button:hover {
+            background-color: #D5006D;
+        }
+        .balloon {
+            font-size: 30px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card" id="page1">
+    <div class="balloon">🎈🎉</div>
+    <h2>HIPIBIDIII ke-26 mbannahhh!</h2>
+    <button class="button" onclick="nextPage(2)">✨ Buka Kejutannya!</button>
+</div>
+
+<div class="card hidden" id="page2">
+    <div class="balloon">💌</div>
+    <h2>Pesan dari adek canci</h2>
+    <p>HIPIBIDIII mbannahhh, BEBEK LOVERS, yang lairnya jam 9 malem mana bersin dulu lagi, yang ngasi remahan krupuk ke syifa pas masi bayik, plisss. Inget udah banyak sekarang umurnya, jari tangan kaki dijejerin udah ga cukupp. jangan tengil tengil, sekarang waktu mbannah fokus kedepan wuasekkk ya emang mbannah cuek abis si. dah gituu pokonya intinya ai lopp yu pul</p>
+    <button class="button" onclick="nextPage(3)">💌 Masih Ada Lagi...</button>
+</div>
+
+<div class="card hidden" id="page3">
+    <div class="balloon">🎂💖</div>
+    <h2>Ilustrasi Kue Ulang Tahun</h2>
+    <p>lopp mbannah💖.</p>
+    <button class="button" onclick="nextPage(1)">📖 Baca Lagi dari Awal</button>
+</div>
+
+<script>
+    function nextPage(page) {
+        const pages = document.querySelectorAll('.card');
+        pages.forEach((p, index) => {
+            p.classList.add('hidden');
+            if (index === page - 1) {
+                p.classList.remove('hidden');
+            }
+        });
+    }
+</script>
+
+</body>
+</html>
